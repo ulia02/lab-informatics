@@ -26,7 +26,7 @@ try:
         print("Ошибка! Выберите '1', '2' или '3' ")
 
     if choice == "1":
-        img = img.filter(ImageFilter.GaussianBlur(radius=2))
+        img = img.filter(ImageFilter.GaussianBlur(radius=3))
         filter_name = "Фильтр Гаусса"
     elif choice == "2":
         img = img.point(lambda x: ((x / 255.0) ** (1/1.5)) * 255.0)
